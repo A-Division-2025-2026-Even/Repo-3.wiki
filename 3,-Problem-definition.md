@@ -1,3 +1,18 @@
 NEED STATEMENT
 
- To design and develop a safe, durable, and affordable robotic toy within a limited budget that (₹5000) is remotely controlled  capable of performing basic robotic tasks such as movement, object interaction, and navigation, also capable of showing Gestures and emotions using Emoji display. The system should include simple mechanisms like locomotion, rotating parts, and small manipulators (The robot must have a degree of freedom of atleast 3) while remaining lightweight (must not exceed more than 2.5kg), and energy efficient. The robot should also encourage learning, curiosity, and problem-solving by demonstrating how basic robotic systems work.
+
+
+Designing and developing a safe, durable, and affordable robotic toy within a limited budget (₹5000) that is remotely controlled and capable of performing basic robotic tasks such as movement, object interaction, and navigation, while also showing gestures and emotions using an emoji display. The system should include simple mechanisms such as locomotion, rotating parts, and small manipulators (the robot must have a degree of freedom of at least 3) while remaining lightweight (must not exceed 2.5 kg) and energy efficient. The robot should also encourage learning, curiosity, and problem-solving by demonstrating how basic robotic systems work.
+
+
+
+
+
+
+
+
+
+
+
+
+
